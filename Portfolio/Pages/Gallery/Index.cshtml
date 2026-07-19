@@ -1,0 +1,53 @@
+﻿@page
+@model Portfolio.Pages.Gallery.IndexModel
+@{
+    ViewData["Title"] = "Gallery";
+}
+<div class="container text-center">
+    <h1 class="display-3 zen-dots">Gallery</h1>
+</div>
+
+<div id="carouselFilm" class="carousel slide">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselFilm" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselFilm" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselFilm" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#carouselFilm" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        <button type="button" data-bs-target="#carouselFilm" data-bs-slide-to="4" aria-label="Slide 5"></button>
+        <button type="button" data-bs-target="#carouselFilm" data-bs-slide-to="5" aria-label="Slide 6"></button>
+        <button type="button" data-bs-target="#carouselFilm" data-bs-slide-to="6" aria-label="Slide 7"></button>
+    </div>
+
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="images/maisy.jpg" class="d-block w-100" alt="Maisy: a Holland Lop bunny" />
+        </div>
+        <div class="carousel-item">
+            <img src="images/clouds.jpg" class="d-block w-100" alt="Cloudy sky" />
+        </div>
+        <div class="carousel-item">
+            <img src="images/maisy_bw.jpg" class="d-block w-100" alt="Black and white photo of Maisy" />
+        </div>
+        <div class="carousel-item">
+            <img src="images/lens_flare.jpg" class="d-block w-100" alt="Lens flare over a grassy field" />
+        </div>
+        <div class="carousel-item">
+            <img src="images/chairs.jpg" class="d-block w-100" alt="Patio chairs" />
+        </div>
+        <div class="carousel-item">
+            <img src="images/snowy.jpg" class="d-block w-100" alt="Snowy tree" />
+        </div>
+        <div class="carousel-item">
+            <img src="images/vines.jpg" class="d-block w-100" alt="Creeping ivy vines" />
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselFilm" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselFilm" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
